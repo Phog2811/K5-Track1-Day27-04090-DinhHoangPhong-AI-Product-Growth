@@ -18,7 +18,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Tô màu bằng s
 | VẬN HÀNH | O3 | Chi phí AI của 10% người trả tiền dùng nặng nhất | Khối 2 không có chi phí theo người | Xanh ≤ 85.000đ · Vàng 85.001–95.000đ · Đỏ > 95.000đ | TỰ TÍNH | O2 | XÁM |
 | VẬN HÀNH | O4 | Người miễn phí trên mỗi người trả tiền | 9.000 ÷ 610 ≈ 14,8 | Xanh ≤ 0,4 · Vàng 0,4–4,4 · Đỏ > 4,4 | TỰ TÍNH | G2 | ĐỎ |
 | KẾT QUẢ | G1 | Churn người trả tiền mỗi tháng | Khối 2 không có số huỷ gia hạn | Xanh ≤ 5,6% · Vàng 5,6–8,5% · Đỏ > 8,5% | TỰ TÍNH (NGÀNH tham chiếu) | | XÁM |
-| KẾT QUẢ | G2 | Thời gian hoàn vốn CAC | 420.000 ÷ (99.000 − 28.000 − 2.500 × 14,75) = 420.000 ÷ 34.115 ≈ 12,3 tháng (O2 lấy theo kế hoạch Khối 1 vì chưa đo) | Xanh ≤ 6 · Vàng 6–7 · Đỏ > 7 tháng | TỰ TÍNH | | ĐỎ |
+| KẾT QUẢ | G2 | Thời gian hoàn vốn CAC | 420.000 ÷ (99.000 − 28.000 − 2.500 × 14,754) = 420.000 ÷ 34.115 ≈ 12,3 tháng (O2 lấy theo kế hoạch Khối 1 vì chưa đo) | Xanh ≤ 6 · Vàng 6–7 · Đỏ > 7 tháng | TỰ TÍNH | | ĐỎ |
 
 Đọc nhanh: đợt 3 là đợt vào sau chiến dịch quảng cáo lớn, và đường giữ chân của nó không có sàn (W1 49%, W6 13%, vẫn đang rơi). Trong khi đó đợt 1 và 2 đã phẳng quanh 32–35%. Gói miễn phí đang đè lên kinh tế đơn vị: mỗi người trả tiền gánh khoảng 14,8 người miễn phí, tức 36.885đ/tháng, nên hoàn vốn kéo dài gấp đôi mục tiêu.
 
