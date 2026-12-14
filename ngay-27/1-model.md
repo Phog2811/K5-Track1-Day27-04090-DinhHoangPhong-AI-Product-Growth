@@ -37,9 +37,9 @@ Sáu dòng đầu chép đúng slide **"Bộ chỉ số B2C"** (deck Day 27, tra
 
 ## Đối chiếu với mức đèn trong deck (thêm 14/12/2026, sau commit ngưỡng)
 
-Ngưỡng đã commit ở `ee3f408` **giữ nguyên**: đổi ngưỡng sau khi thấy số tháng đầu là đặt lại đích sau khi bắn. Đối chiếu dưới đây chỉ để coach thấy chỗ bài lệch deck và vì sao.
+Ngưỡng đã commit ở `ee3f408` giữ nguyên, trừ O3: đổi ngưỡng sau khi thấy số tháng đầu là đặt lại đích sau khi bắn. O3 được đổi vì lý do từ deck, không phải từ Khối 2, và Khối 2 không có số O3.
 
 - **Chuyển đổi trả tiền (O1):** deck đặt > 8,5% / 5–8,5% / < 5% cho "dùng thử → trả tiền" (RevenueCat 03/2026, app có AI). Bài đặt ≥ 5,5% / 2,1–5,5% / < 2,1% theo số "tải app → trả tiền" của app freemium, một định nghĩa khác. Số Khối 2 là 5,1%, tô theo cả hai thang đều ra VÀNG.
 - **Kích hoạt ngày đầu (L1):** deck đặt xanh khi cao hơn mốc 30%. Bài để TỰ ĐO, chưa có mốc. Theo mức của deck, 34% của Khối 2 sẽ là XANH; dashboard vẫn để XÁM theo ngưỡng đã commit.
-- **Nhóm dùng nặng (O3):** deck đo tỷ lệ tiền AI ÷ doanh thu, đỏ khi > 0,6 (tức > 59.400đ với giá 99.000đ). Bài đo bằng đồng, đỏ khi > 95.000đ, suy từ trần hoàn vốn. Thang của deck chặt hơn: ngay số kế hoạch 85.000đ của Khối 1 đã là đỏ theo deck. Đây là chỗ ngưỡng của bài lỏng nhất, nên sửa ở chu kỳ đặt ngưỡng sau.
+- **Nhóm dùng nặng (O3):** bản commit ở `ee3f408` đo bằng đồng (đỏ > 95.000đ), lỏng hơn deck. Ngày 14/12/2026 đã **đổi theo deck**: tỷ lệ tiền AI ÷ doanh thu, đỏ > 0,6. O3 đang XÁM nên việc đổi không làm đổi màu nào. Theo thang mới, số kế hoạch Khối 1 (85.000 ÷ 99.000 ≈ 0,86) đã đỏ ngay từ đầu.
 - **Đèn bật trước:** deck chọn hình dạng đường giữ chân sau D30 (ngừng rơi hay chưa); bài chọn L2 (giữ chân W4 so với mốc), cùng một đèn. Đợt 3 trong Khối 2 tới W6 vẫn rơi (W4 20%, W5 16%, W6 13%), nên theo deck cũng là đèn xấu.

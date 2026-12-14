@@ -19,10 +19,10 @@ Phản xạ sai hay gặp của B2C là **đổ thêm quảng cáo** để bù s
 - KHÔNG THÌ: Không đổi mô hình rẻ hơn cho mọi cuộc họp của mọi người trước khi biết chi phí dồn vào nhóm nào; không tăng giá gói 99.000đ của người đang trả tiền để bù.
 
 ## Luật 3 · O3
-- NẾU: O3 (chi phí AI của 10% người trả tiền dùng nặng nhất) > 95.000đ/tháng
+- NẾU: O3 (chi phí AI của 10% người trả tiền dùng nặng nhất ÷ doanh thu mỗi người) > 0,6, tức > 59.400đ/tháng
 - TRONG: 2 tuần liên tiếp
 - VÀ: nhóm 10% có ≥ 30 người
-- THÌ: Giới hạn số phút ghi của gói 99.000đ ở mức để chi phí AI của một người không quá 85.000đ/tháng (mức Khối 1); tách phần vượt sang gói trên trả thêm; gửi email báo trước 7 ngày cho đúng nhóm này kèm số phút họ đã dùng.
+- THÌ: Giới hạn số phút ghi của gói 99.000đ ở mức để chi phí AI của một người không quá 59.400đ/tháng (0,6 × 99.000đ); tách phần vượt sang gói trên trả thêm; gửi email báo trước 7 ngày cho đúng nhóm này kèm số phút họ đã dùng.
 - KHÔNG THÌ: Không khoá tài khoản hay cắt ngang cuộc họp đang ghi của người dùng nặng: đây là nhóm dùng thật nhất, mất họ là mất người giới thiệu tốt nhất.
 
 ## Luật 4 · O4 ⏹

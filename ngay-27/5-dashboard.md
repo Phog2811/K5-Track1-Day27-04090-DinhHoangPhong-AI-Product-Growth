@@ -15,7 +15,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Tô màu bằng s
 | BÁO SỚM | L2 | Giữ chân W4 theo đợt | Đợt 3: W4 20%; mốc = (37 + 34) ÷ 2 = 35,5% → thấp hơn 15,5 điểm %. W5: 16% so với mốc (36 + 33) ÷ 2 = 34,5% → thấp hơn 18,5 điểm % | Xanh: thấp hơn mốc ≤ 2 điểm % · Vàng 2–4 · Đỏ > 4 | TỰ ĐO + TỰ TÍNH | G1 | ĐỎ |
 | VẬN HÀNH | O1 | Chuyển đổi miễn phí → trả tiền trong 35 ngày | 5,1% (5,1% × 12.000 ≈ 612, khớp 610 người trả tiền) | Xanh ≥ 5,5% · Vàng 2,1–5,5% · Đỏ < 2,1% | NGÀNH | G2 | VÀNG |
 | VẬN HÀNH | O2 | Chi phí AI mỗi người trả tiền | Khối 2 không có hoá đơn mô hình | Xanh ≤ 28.000đ · Vàng 28.001–29.000đ · Đỏ > 29.000đ | TỰ TÍNH | G2 | XÁM |
-| VẬN HÀNH | O3 | Chi phí AI của 10% người trả tiền dùng nặng nhất | Khối 2 không có chi phí theo người | Xanh ≤ 85.000đ · Vàng 85.001–95.000đ · Đỏ > 95.000đ | TỰ TÍNH | O2 | XÁM |
+| VẬN HÀNH | O3 | Chi phí AI của nhóm dùng nặng ÷ doanh thu mỗi người | Khối 2 không có chi phí theo người (kế hoạch Khối 1: 85.000 ÷ 99.000 ≈ 0,86) | Xanh < 0,3 · Vàng 0,3–0,6 · Đỏ > 0,6 | TỰ TÍNH (mức đèn deck) | O2 | XÁM |
 | VẬN HÀNH | O4 | Người miễn phí trên mỗi người trả tiền | 9.000 ÷ 610 ≈ 14,8 | Xanh ≤ 0,4 · Vàng 0,4–4,4 · Đỏ > 4,4 | TỰ TÍNH | G2 | ĐỎ |
 | KẾT QUẢ | G1 | Churn người trả tiền mỗi tháng | Khối 2 không có số huỷ gia hạn | Xanh ≤ 5,6% · Vàng 5,6–8,5% · Đỏ > 8,5% | TỰ TÍNH (NGÀNH tham chiếu) | | XÁM |
 | KẾT QUẢ | G2 | Thời gian hoàn vốn CAC | 420.000 ÷ (99.000 − 28.000 − 2.500 × 14,754) = 420.000 ÷ 34.115 ≈ 12,3 tháng (O2 lấy theo kế hoạch Khối 1 vì chưa đo) | Xanh ≤ 6 · Vàng 6–7 · Đỏ > 7 tháng | TỰ TÍNH | | ĐỎ |
@@ -26,7 +26,7 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). Tô màu bằng s
 
 1. ⏹ NẾU L2 của một đợt thấp hơn mốc hơn 4 điểm % TRONG 2 tuần đo liên tiếp (W4, W5) VÀ đợt ≥ 1.000 người THÌ dừng chiến dịch quảng cáo đã đưa đợt đó vào và gọi 15 người đã ngừng dùng KHÔNG THÌ không tăng ngân sách hay mở kênh quảng cáo mới để bù số đăng ký.
 2. ⏹ NẾU O2 > 29.000đ/người trả tiền/tháng TRONG 2 tuần liên tiếp VÀ ≥ 300 tài khoản trả tiền THÌ tắt tạo lại biên bản không giới hạn (còn 2 lần) và chuyển họp dưới 15 phút sang mô hình rẻ hơn KHÔNG THÌ không đổi mô hình rẻ cho mọi cuộc họp và không tăng giá người đang trả tiền.
-3. NẾU O3 > 95.000đ/tháng TRONG 2 tuần liên tiếp VÀ nhóm 10% ≥ 30 người THÌ giới hạn số phút ghi ở mức chi phí AI 85.000đ/người và tách phần vượt sang gói trên KHÔNG THÌ không khoá tài khoản hay cắt ngang cuộc họp đang ghi của người dùng nặng.
+3. NẾU O3 > 0,6 (> 59.400đ/tháng) TRONG 2 tuần liên tiếp VÀ nhóm 10% ≥ 30 người THÌ giới hạn số phút ghi ở mức chi phí AI 59.400đ/người và tách phần vượt sang gói trên KHÔNG THÌ không khoá tài khoản hay cắt ngang cuộc họp đang ghi của người dùng nặng.
 4. ⏹ NẾU O4 > 4,4 TRONG 2 tuần đo liên tiếp VÀ ≥ 300 tài khoản trả tiền THÌ cắt gói miễn phí người mới từ 3 xuống 1 cuộc họp/tháng và dừng nhóm quảng cáo có O1 < 2,1% KHÔNG THÌ không giảm giá 99.000đ hay tặng tháng miễn phí.
 5. NẾU O1 < 2,1% TRONG 2 đợt liên tiếp VÀ mỗi đợt ≥ 1.000 người THÌ gọi 15 người dùng hết lượt miễn phí mà không trả tiền và dời màn hình nâng cấp ra sau biên bản thứ 3 KHÔNG THÌ không giảm giá và không mở thêm lượt miễn phí.
 
@@ -51,5 +51,5 @@ Mỗi cổng đúng **một** chỉ số gác cổng, một ngưỡng có số, 
 |---|---|---|
 | L1 · Kích hoạt ngày đầu | Khối 2 chỉ cho 34% gộp cả tháng, chưa có mốc để so; cần tách L1 theo đợt cho 2 đợt kế tiếp rồi lấy làm mốc | 11/01/2027 |
 | O2 · Chi phí AI mỗi người trả tiền | Gắn id người dùng vào mỗi lệnh gọi mô hình, đối soát với hoá đơn nhà cung cấp mô hình trong 2 tuần | 28/12/2026 |
-| O3 · Chi phí AI của 10% người trả tiền dùng nặng nhất | Cùng dữ liệu của O2, xếp tài khoản trả tiền theo chi phí và lấy 10% trên cùng | 28/12/2026 |
+| O3 · Chi phí AI của nhóm dùng nặng ÷ doanh thu mỗi người | Cùng dữ liệu của O2, xếp tài khoản trả tiền theo chi phí và lấy 10% trên cùng | 28/12/2026 |
 | G1 · Churn người trả tiền mỗi tháng | Khối 2 không có số huỷ gia hạn; xuất báo cáo huỷ gia hạn và gia hạn thất bại của tháng 12/2026 từ cổng thanh toán | 05/01/2027 |

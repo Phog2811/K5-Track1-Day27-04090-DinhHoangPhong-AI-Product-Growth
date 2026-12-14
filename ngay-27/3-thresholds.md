@@ -12,7 +12,7 @@ Cách làm: [docs/05](../docs/05-tram-3-nguong.md). **Commit và push file này 
 | L2 | Giữ chân W4 theo đợt | thấp hơn mốc ≤ 2 điểm % (hoặc cao hơn mốc) | thấp hơn mốc 2–4 điểm % | thấp hơn mốc > 4 điểm % | TỰ ĐO: mốc = trung bình W4 của đợt 1 và đợt 2, đo 2 chu kỳ từ 19/10/2026, dự kiến có mốc ngày 30/11/2026 · TỰ TÍNH: biên nhiễu, xem phép tính L2 | Chưa có số tuyệt đối nào đứng được, nên so mỗi đợt mới với hai đợt đầu; 2 và 4 điểm % là 1 và 2 sai số chuẩn, để lệch nằm trong nhiễu thì không bật đỏ. |
 | O1 | Chuyển đổi miễn phí → trả tiền trong 35 ngày | ≥ 5,5% | 2,1–5,5% | < 2,1% | NGÀNH: RevenueCat State of Subscription Apps 2026, trung vị download → trả tiền ngày 35 của app freemium 2,1%; RevenueCat 2025 qua bản tóm tắt của RocketShip HQ, phân vị 75 Bắc Mỹ 5,5% · kiểm tra 14/12/2026 | Thấp hơn trung vị freemium là kém hơn nửa số app cùng mô hình; xanh đặt ở phân vị 75 vì O4 cho thấy mỗi người trả tiền gánh được rất ít người miễn phí, nên mức trung vị chưa đủ. |
 | O2 | Chi phí AI mỗi người trả tiền | ≤ 28.000đ/tháng | 28.001–29.000đ/tháng | > 29.000đ/tháng | TỰ TÍNH: xem phép tính O2 | 29.000đ là mức trần để hoàn vốn CAC ≤ 6 tháng; vàng chỉ rộng 1.000đ vì kế hoạch chỉ chừa đúng 1.000đ biên an toàn. |
-| O3 | Chi phí AI của 10% người trả tiền dùng nặng nhất | ≤ 85.000đ/tháng | 85.001–95.000đ/tháng | > 95.000đ/tháng | TỰ TÍNH: xem phép tính O3 | Riêng nhóm nặng lên quá 95.000đ là đủ đẩy trung bình O2 qua trần 29.000đ, dù 90% còn lại không đổi. |
+| O3 | Chi phí AI của nhóm dùng nặng ÷ doanh thu mỗi người | < 0,3 | 0,3–0,6 | > 0,6 | TỰ TÍNH: mức đèn của bộ chỉ số B2C (deck Day 27, trang 31; deck ghi dòng này không có chuẩn ngành), quy về giá Keeply, xem phép tính O3 · đổi ngày 14/12/2026, xem AI log | Ở 0,3 người dùng nặng vẫn hoàn vốn CAC trong khoảng 6 tháng như mục tiêu; quá 0,6 thì một người nặng cần hơn 10 tháng mới trả xong CAC. |
 | O4 | Người miễn phí trên mỗi người trả tiền | ≤ 0,4 | 0,4–4,4 | > 4,4 | TỰ TÍNH: xem phép tính O4 | Mỗi người miễn phí tốn 2.500đ/tháng do người trả tiền gánh; trên 4,4 người thì hoàn vốn trễ quá 7 tháng. |
 | G1 | Churn người trả tiền mỗi tháng | ≤ 5,6% | 5,6–8,5% | > 8,5% | TỰ TÍNH: xem phép tính G1 · NGÀNH (tham chiếu, không làm đích): RevenueCat 2025 qua bản tóm tắt của RocketShip HQ, giữ chân năm đầu của gói tháng trung vị 8,6% · kiểm tra 14/12/2026 | 5,6% là churn cao nhất còn giữ được LTV/CAC ≥ 3; quá 8,5% thì LTV/CAC < 2, nghĩa là thêm quảng cáo là đốt tiền. |
 | G2 | Thời gian hoàn vốn CAC | ≤ 6 tháng | 6–7 tháng | > 7 tháng | TỰ TÍNH: xem phép tính G2 | 6 tháng là mục tiêu của công ty; quá 7 tháng thì mỗi đợt quảng cáo giam vốn lâu hơn kế hoạch khoảng 17%. |
@@ -42,10 +42,11 @@ Biên nhiễu khi so một đợt với mốc (chỉ dùng cỡ mẫu, chưa dù
 
 ### O3
 
-- Trung bình 28.000đ gồm 10% người nặng với 85.000đ: chi phí của 90% còn lại = (28.000 − 0,1 × 85.000) ÷ 0,9 = 19.500 ÷ 0,9 ≈ 21.667đ
-- Giữ 90% còn lại ở 21.667đ, trung bình chạm trần 29.000đ của O2 khi chi phí nhóm nặng = (29.000 − 0,9 × 21.667) ÷ 0,1 = (29.000 − 19.500) ÷ 0,1 = 95.000đ
-- Xanh ≤ 85.000đ (đúng Khối 1), Vàng 85.001–95.000đ, Đỏ > 95.000đ
-- Ở 95.000đ, lãi gộp của một người nặng chỉ còn 99.000 − 95.000 = 4.000đ/tháng.
+Ngưỡng đổi ngày 14/12/2026 theo mức đèn của deck Day 27 (trang 31). Bản cũ (đỏ > 95.000đ) đã commit ở `ee3f408`; lý do đổi ghi trong AI log. O3 đang XÁM nên việc đổi không làm đổi màu nào.
+- Doanh thu mỗi người trả tiền = 99.000đ/tháng
+- Xanh < 0,3 → chi phí AI nhóm nặng < 0,3 × 99.000 = 29.700đ → lãi gộp > 99.000 − 29.700 = 69.300đ → hoàn vốn < 420.000 ÷ 69.300 ≈ 6,1 tháng (sát mục tiêu 6 tháng)
+- Đỏ > 0,6 → chi phí AI nhóm nặng > 0,6 × 99.000 = 59.400đ → lãi gộp < 99.000 − 59.400 = 39.600đ → hoàn vốn > 420.000 ÷ 39.600 ≈ 10,6 tháng
+- Số kế hoạch Khối 1: 85.000 ÷ 99.000 ≈ 0,86 → đã Đỏ ngay từ kế hoạch: người dùng nặng của Keeply chỉ để lại 14.000đ lãi gộp mỗi tháng, cần 420.000 ÷ 14.000 = 30 tháng mới hoàn vốn.
 
 ### O4
 
