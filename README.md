@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Đinh Hoàng Phong
+- Mã học viên: 2A202604090
+- Lớp: AI20K Cohort 5 (L3-4) · Track 1 · AI Business & Product
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
